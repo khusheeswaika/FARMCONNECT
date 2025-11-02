@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Profile | Meera Devi</title>
+  <link rel="stylesheet" href="farmer_profile.css">
+</head>
+<body>
+
+  <header>
+    <h2 class="logo">🌿 Meera Devi’s Products</h2>
+    <nav>
+      <a href="demo.html">← Back</a>
+      <a href="cart.html">Cart 🛒</a>
+    </nav>
+  </header>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?milk" alt="">
+      <h3>Fresh Cow Milk</h3>
+      <p>₹60 / Litre</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?paneer" alt="">
+      <h3>Homemade Paneer</h3>
+      <p>₹250 / Kg</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?curd" alt="">
+      <h3>Pure Curd</h3>
+      <p>₹80 / Kg</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?butter" alt="">
+      <h3>Homemade Butter</h3>
+      <p>₹180 / 500g</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?ghee" alt="">
+      <h3>Pure Ghee</h3>
+      <p>₹600 / Litre</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?honey" alt="">
+      <h3>Organic Honey</h3>
+      <p>₹350 / 500g</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?cheese" alt="">
+      <h3>Farm Cheese</h3>
+      <p>₹400 / Kg</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?lassi" alt="">
+      <h3>Sweet Lassi</h3>
+      <p>₹40 / Glass</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?cream" alt="">
+      <h3>Fresh Cream</h3>
+      <p>₹150 / 500g</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="https://source.unsplash.com/200x150/?milkshake" alt="">
+      <h3>Chocolate Milkshake</h3>
+      <p>₹60 / Glass</p>
+      <div class="counter">
+        <button class="minus">−</button>
+        <span class="count">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Handle + and - buttons
+    document.querySelectorAll('.product').forEach(product => {
+      const plus = product.querySelector('.plus');
+      const minus = product.querySelector('.minus');
+      const count = product.querySelector('.count');
+
+      plus.addEventListener('click', () => {
+        count.textContent = parseInt(count.textContent) + 1;
+      });
+
+      minus.addEventListener('click', () => {
+        if (parseInt(count.textContent) > 0) {
+          count.textContent = parseInt(count.textContent) - 1;
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
